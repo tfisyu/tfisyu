@@ -1,8 +1,6 @@
 ### OI!!! meu nome é yuri 👍
 
 ##
-estudo front-end há aproximadamente 2 anos e gosto bastante de trabalhar com react e typescript!!
-
 <a href="https://github.com/tfisyu/github-readme-stats">
   <img height=150 align="center" src="https://github-readme-stats.vercel.app/api?username=tfisyu&show_icons=true&theme=radical&bg_color=00000000" />
 </a>
